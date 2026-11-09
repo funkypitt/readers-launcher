@@ -42,6 +42,7 @@ import androidx.compose.ui.unit.dp
 import com.freedomfighter.readerslauncher.App
 import com.freedomfighter.readerslauncher.R
 import com.freedomfighter.readerslauncher.data.TasksTile
+import com.freedomfighter.readerslauncher.ui.listBottom
 import com.freedomfighter.readerslauncher.ui.LocalColors
 import com.freedomfighter.readerslauncher.ui.LocalTypo
 import com.freedomfighter.readerslauncher.ui.Nav
@@ -202,7 +203,7 @@ fun TasksSetupScreen(nav: Nav, app: App, tileId: String?) {
     Page {
         Column(Modifier.fillMaxSize()) {
             ScreenTitle(stringResource(R.string.tasks_setup_title), onBack = { nav.pop() })
-            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = 24.dp)) {
+            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = listBottom())) {
                 item {
                     Small(stringResource(R.string.tasks_setup_help), Modifier.padding(horizontal = rowPadH, vertical = 12.dp), maxLines = 8)
                     Rule()

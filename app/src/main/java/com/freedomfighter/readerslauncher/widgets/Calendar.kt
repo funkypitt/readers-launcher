@@ -16,6 +16,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.ui.Alignment
+import com.freedomfighter.readerslauncher.ui.listBottom
 import com.freedomfighter.readerslauncher.ui.noRippleClickable
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.layout.Row
@@ -295,7 +296,7 @@ fun AgendaScreen(nav: Nav, app: App, tileId: String) {
             TextRow(stringResource(R.string.agenda_open), size = typo.title, onClick = { CalendarSource.openApp(context, tile.app) })
             TextRow(stringResource(R.string.agenda_new_event), size = typo.title, onClick = { CalendarSource.newEvent(context, tile.app) })
             Rule()
-            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(top = 8.dp, bottom = 24.dp)) {
+            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(top = 8.dp, bottom = listBottom())) {
                 for ((label, list) in listOf(R.string.calendar_today to today, R.string.calendar_tomorrow to tomorrow)) {
                     item { Small(stringResource(label), Modifier.padding(horizontal = rowPadH).padding(top = 18.dp, bottom = 4.dp), color = colors.dim) }
                     if (list.isEmpty()) item { Small(stringResource(R.string.calendar_none), Modifier.padding(horizontal = rowPadH, vertical = 8.dp)) }
@@ -342,7 +343,7 @@ fun CalendarSetupScreen(nav: Nav, app: App, tileId: String?) {
                 TextRow(stringResource(R.string.calendar_permission)) { permLauncher.launch(Manifest.permission.READ_CALENDAR) }
                 Rule()
             }
-            LazyColumn(contentPadding = PaddingValues(top = 8.dp, bottom = 24.dp)) {
+            LazyColumn(contentPadding = PaddingValues(top = 8.dp, bottom = listBottom())) {
                 // Which app opens when the tile or an event is tapped: Reader's Calendar first when installed.
                 item { Small(stringResource(R.string.calendar_opens_with), Modifier.padding(horizontal = rowPadH).padding(top = 10.dp, bottom = 4.dp), color = colors.dim) }
                 items(apps, key = { "app-" + it.first }) { (pkg, label) ->

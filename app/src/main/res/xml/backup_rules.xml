@@ -1,2 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<full-backup-content />
+<!-- Auto Backup (Android 6-11): keep the home screen, the settings and the books'
+     positions, leave out the book files themselves, which would blow the 25 MB quota
+     and silently cancel the whole backup. -->
+<full-backup-content>
+    <exclude domain="file" path="books" />
+</full-backup-content>

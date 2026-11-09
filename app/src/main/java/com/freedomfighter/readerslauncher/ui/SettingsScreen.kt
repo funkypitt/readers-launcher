@@ -69,7 +69,7 @@ fun SettingsScreen(nav: Nav, app: App) {
     Page {
         Column(Modifier.fillMaxSize()) {
             ScreenTitle(stringResource(R.string.settings_title), onBack = { nav.pop() })
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(top = 8.dp, bottom = 32.dp)) {
+            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(top = 8.dp, bottom = listBottom(32.dp))) {
                 TextRow(stringResource(R.string.settings_theme, themeName(s.theme)), size = typo.title) { app.prefs.nextTheme() }
                 val fontName = when (s.font) {
                     FontChoice.SERIF -> stringResource(R.string.font_serif)

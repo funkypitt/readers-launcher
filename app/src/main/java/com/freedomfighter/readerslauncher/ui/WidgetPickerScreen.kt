@@ -114,7 +114,7 @@ fun WidgetPickerScreen(nav: Nav, app: App) {
     Page {
         Column(Modifier.fillMaxSize()) {
             ScreenTitle(stringResource(R.string.menu_add_widget), onBack = { nav.pop() })
-            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = 24.dp)) {
+            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = listBottom())) {
                 item { Small(stringResource(R.string.widgets_builtin), Modifier.padding(horizontal = rowPadH, vertical = 10.dp)) }
                 item {
                     TextRow(stringResource(R.string.widget_clock), secondary = stringResource(R.string.widget_clock_desc)) {

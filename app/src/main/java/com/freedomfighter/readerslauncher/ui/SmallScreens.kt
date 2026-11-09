@@ -38,7 +38,7 @@ fun HiddenScreen(nav: Nav, app: App) {
         Column(Modifier.fillMaxSize()) {
             ScreenTitle(stringResource(R.string.hidden_title), onBack = { nav.pop() })
             if (home.hidden.isEmpty()) Small(stringResource(R.string.no_apps), Modifier.padding(rowPadH))
-            LazyColumn(contentPadding = PaddingValues(top = 8.dp, bottom = 24.dp)) {
+            LazyColumn(contentPadding = PaddingValues(top = 8.dp, bottom = listBottom())) {
                 items(home.hidden, key = { it.key }) { ref ->
                     TextRow(home.labelFor(app, ref), secondary = stringResource(R.string.menu_unhide)) {
                         app.store.setHidden(ref, false)
@@ -72,7 +72,7 @@ fun RecentsScreen(nav: Nav, app: App) {
             } else if (recents?.isEmpty() == true) {
                 Small(stringResource(R.string.recents_empty), Modifier.padding(rowPadH))
             }
-            LazyColumn(contentPadding = PaddingValues(top = 8.dp, bottom = 24.dp)) {
+            LazyColumn(contentPadding = PaddingValues(top = 8.dp, bottom = listBottom())) {
                 items(recents ?: emptyList(), key = { it.ref.key }) { e ->
                     TextTile(e.label, onClick = { app.apps.launch(e.ref); nav.home() }, onLongPress = { app.apps.openAppInfo(e.ref) })
                 }

@@ -25,6 +25,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.freedomfighter.readerslauncher.App
 import com.freedomfighter.readerslauncher.R
+import com.freedomfighter.readerslauncher.ui.listBottom
 import com.freedomfighter.readerslauncher.ui.LocalColors
 import com.freedomfighter.readerslauncher.ui.LocalTypo
 import com.freedomfighter.readerslauncher.ui.Nav
@@ -106,7 +107,7 @@ fun WordScreen(nav: Nav, @Suppress("UNUSED_PARAMETER") app: App) {
     Page {
         Column(Modifier.fillMaxSize()) {
             ScreenTitle(stringResource(R.string.widget_word), onBack = { nav.pop() })
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = rowPadH, vertical = 20.dp)) {
+            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(start = rowPadH, end = rowPadH, top = 20.dp, bottom = listBottom(20.dp))) {
                 val w = word
                 if (w == null) {
                     Small(stringResource(R.string.reader_loading))

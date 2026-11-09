@@ -7,14 +7,14 @@ plugins {
 
 android {
     namespace = "com.freedomfighter.readerslauncher"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.freedomfighter.readerslauncher"
         minSdk = 26
-        targetSdk = 34
-        versionCode = 49
-        versionName = "1.27.1"
+        targetSdk = 36
+        versionCode = 50
+        versionName = "1.28.0"
     }
 
     buildTypes {

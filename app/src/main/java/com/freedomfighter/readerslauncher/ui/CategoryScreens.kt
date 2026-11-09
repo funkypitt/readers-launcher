@@ -48,7 +48,7 @@ fun CategoryScreen(nav: Nav, app: App, tileId: String) {
             if (tile.apps.isEmpty()) {
                 TextRow(stringResource(R.string.category_add_apps), onClick = { nav.push(Screen.CategoryEdit(tileId)) })
             }
-            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(top = 8.dp, bottom = 24.dp)) {
+            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(top = 8.dp, bottom = listBottom())) {
                 itemsIndexed(tile.apps, key = { _, r -> r.key }) { _, ref ->
                     // Same gestures as an app tile on the home screen: tap, long press, double tap.
                     TextTile(

@@ -134,7 +134,7 @@ fun <T> ReorderableList(
                 dragIndex = -1; dragOffset = 0f
             }
         },
-        contentPadding = PaddingValues(bottom = 24.dp)
+        contentPadding = PaddingValues(bottom = listBottom())
     ) {
         itemsIndexed(working, key = { _, it -> key(it) }) { index, item ->
             val dragging = index == dragIndex

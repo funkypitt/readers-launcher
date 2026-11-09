@@ -24,6 +24,7 @@ import androidx.lifecycle.lifecycleScope
 import com.freedomfighter.readerslauncher.App
 import com.freedomfighter.readerslauncher.MainActivity
 import com.freedomfighter.readerslauncher.R
+import com.freedomfighter.readerslauncher.ui.listBottom
 import com.freedomfighter.readerslauncher.ui.LocalTypo
 import com.freedomfighter.readerslauncher.ui.Nav
 import com.freedomfighter.readerslauncher.ui.Page
@@ -83,7 +84,7 @@ fun RestoreScreen(nav: Nav, app: App) {
     Page {
         Column(Modifier.fillMaxSize()) {
             ScreenTitle(stringResource(R.string.restore_backup), onBack = { app.pendingRestore = null; nav.pop() })
-            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(top = 8.dp, bottom = 16.dp)) {
+            LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(top = 8.dp, bottom = listBottom(16.dp))) {
                 item {
                     val h = backup.home
                     val date = backup.exported.take(10).ifBlank { "—" }
