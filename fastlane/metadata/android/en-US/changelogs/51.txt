@@ -1,0 +1,1 @@
+Adds the built-in poem-of-the-day home-screen tile for Reader's Poems.

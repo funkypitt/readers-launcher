@@ -42,6 +42,11 @@ data class ClockTile(override val id: String = newId()) : Tile()
 @SerialName("word")
 data class WordTile(override val id: String = newId()) : Tile()
 
+/** Reader's Poems: today's poem title and author. */
+@Serializable
+@SerialName("poem")
+data class PoemTile(override val id: String = newId()) : Tile()
+
 /** The book being read (from Reader's Books' provider). */
 @Serializable
 @SerialName("book")

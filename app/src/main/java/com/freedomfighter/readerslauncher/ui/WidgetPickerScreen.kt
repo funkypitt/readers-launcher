@@ -134,6 +134,11 @@ fun WidgetPickerScreen(nav: Nav, app: App) {
                     }
                 }
                 item {
+                    TextRow(stringResource(R.string.widget_poem), secondary = stringResource(R.string.widget_poem_desc)) {
+                        app.store.addTile(com.freedomfighter.readerslauncher.data.PoemTile()); nav.pop()
+                    }
+                }
+                item {
                     TextRow(stringResource(R.string.widget_book), secondary = stringResource(R.string.widget_book_desc)) {
                         app.store.addTile(BookTile()); nav.pop()
                     }

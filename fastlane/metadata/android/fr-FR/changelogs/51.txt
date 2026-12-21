@@ -1,0 +1,1 @@
+Ajoute la tuile d'accueil « poème du jour » pour Reader's Poems.

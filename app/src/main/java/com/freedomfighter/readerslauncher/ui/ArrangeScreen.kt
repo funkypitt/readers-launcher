@@ -21,6 +21,7 @@ import com.freedomfighter.readerslauncher.data.TasksTile
 import com.freedomfighter.readerslauncher.data.Tile
 import com.freedomfighter.readerslauncher.data.WeatherTile
 import com.freedomfighter.readerslauncher.data.WordTile
+import com.freedomfighter.readerslauncher.data.PoemTile
 import com.freedomfighter.readerslauncher.data.BookTile
 import com.freedomfighter.readerslauncher.data.NotesTile
 import com.freedomfighter.readerslauncher.data.MindfulTile
@@ -41,6 +42,7 @@ fun ArrangeScreen(nav: Nav, app: App) {
         "calendar" to stringResource(R.string.widget_calendar),
         "tasks" to stringResource(R.string.widget_tasks),
         "word" to stringResource(R.string.widget_word),
+        "poem" to stringResource(R.string.widget_poem),
         "book" to stringResource(R.string.widget_book),
         "notes" to stringResource(R.string.widget_notes),
         "mindful" to stringResource(R.string.widget_mindful),
@@ -55,6 +57,7 @@ fun ArrangeScreen(nav: Nav, app: App) {
         is CategoryTile -> t.name
         is ClockTile -> "— " + names["clock"]
         is WordTile -> "— " + names["word"]
+        is PoemTile -> "— " + names["poem"]
         is BookTile -> "— " + names["book"]
         is NotesTile -> "— " + names["notes"]
         is MindfulTile -> "— " + names["mindful"]

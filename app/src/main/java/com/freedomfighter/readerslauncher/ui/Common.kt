@@ -374,7 +374,7 @@ fun cellHeight(): Dp {
 
 fun tileCells(tile: com.freedomfighter.readerslauncher.data.Tile): Int = when (tile) {
     is com.freedomfighter.readerslauncher.data.AppTile, is com.freedomfighter.readerslauncher.data.CategoryTile -> 2
-    is com.freedomfighter.readerslauncher.data.WordTile, is com.freedomfighter.readerslauncher.data.CalendarTile,
+    is com.freedomfighter.readerslauncher.data.WordTile, is com.freedomfighter.readerslauncher.data.PoemTile, is com.freedomfighter.readerslauncher.data.CalendarTile,
     is com.freedomfighter.readerslauncher.data.TasksTile, is com.freedomfighter.readerslauncher.data.BookTile,
     is com.freedomfighter.readerslauncher.data.NotesTile, is com.freedomfighter.readerslauncher.data.MindfulTile,
     is com.freedomfighter.readerslauncher.data.FoodTile, is com.freedomfighter.readerslauncher.data.NightTile, is com.freedomfighter.readerslauncher.data.AttentionTile,

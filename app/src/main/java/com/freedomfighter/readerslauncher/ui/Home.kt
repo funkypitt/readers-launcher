@@ -61,6 +61,7 @@ import com.freedomfighter.readerslauncher.data.TasksTile
 import com.freedomfighter.readerslauncher.data.Tile
 import com.freedomfighter.readerslauncher.data.WeatherTile
 import com.freedomfighter.readerslauncher.data.WordTile
+import com.freedomfighter.readerslauncher.data.PoemTile
 import com.freedomfighter.readerslauncher.data.BookTile
 import com.freedomfighter.readerslauncher.data.NotesTile
 import com.freedomfighter.readerslauncher.data.MindfulTile
@@ -78,6 +79,7 @@ import com.freedomfighter.readerslauncher.widgets.MindfulTileView
 import com.freedomfighter.readerslauncher.widgets.BookTileView
 import com.freedomfighter.readerslauncher.widgets.NotesTileView
 import com.freedomfighter.readerslauncher.widgets.WordTileView
+import com.freedomfighter.readerslauncher.widgets.PoemTileView
 import com.freedomfighter.readerslauncher.widgets.AppWidgetTileView
 import com.freedomfighter.readerslauncher.widgets.CalendarTileView
 import com.freedomfighter.readerslauncher.widgets.ClockTileView
@@ -480,6 +482,7 @@ private fun tileTitle(tile: Tile, state: HomeState, app: App): String? = when (t
     is CategoryTile -> tile.name
     is ClockTile -> stringResource(R.string.widget_clock)
     is WordTile -> stringResource(R.string.widget_word)
+    is PoemTile -> stringResource(R.string.widget_poem)
     is BookTile -> stringResource(R.string.widget_book)
     is NotesTile -> stringResource(R.string.widget_notes)
     is MindfulTile -> stringResource(R.string.widget_mindful)
@@ -539,6 +542,7 @@ private fun tileMenuItems(
         }
         is ClockTile -> moveItems + remove
         is WordTile -> moveItems + remove
+        is PoemTile -> moveItems + remove
         is BookTile -> moveItems + remove
         is NotesTile -> moveItems + remove
         is RecorderTile -> moveItems + remove
@@ -598,6 +602,7 @@ private fun TileView(
         is CategoryTile -> TextTile(tile.name, onClick = { nav.push(Screen.Category(tile.id)) }, onLongPress = onLongPress)
         is ClockTile -> ClockTileView(onLongPress)
         is WordTile -> WordTileView(nav, onLongPress)
+        is PoemTile -> PoemTileView(onLongPress)
         is BookTile -> BookTileView(onLongPress)
         is NotesTile -> NotesTileView(onLongPress)
         is RecorderTile -> RecorderTileView(onLongPress)

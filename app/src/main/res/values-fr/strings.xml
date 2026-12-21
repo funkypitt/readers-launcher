@@ -254,4 +254,6 @@
     <string name="cannot_open_shortcut">impossible d\'ouvrir le raccourci</string>
     <string name="work_profile">travail</string>
     <string name="calendar_untitled">(sans titre)</string>
+    <string name="widget_poem">poème du jour</string>
+    <string name="widget_poem_desc">le titre et l\'auteur du poème du jour (nécessite Reader\'s Poems)</string>
 </resources>

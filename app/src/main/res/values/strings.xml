@@ -276,4 +276,6 @@
     <string name="cannot_open_shortcut">cannot open the shortcut</string>
     <string name="work_profile">work</string>
     <string name="calendar_untitled">(untitled)</string>
+    <string name="widget_poem">poem of the day</string>
+    <string name="widget_poem_desc">today\'s poem title and author (needs Reader\'s Poems)</string>
 </resources>
