@@ -1,0 +1,12 @@
+Ein schwarz-weißer Android-Launcher nur aus Text, im Geist des Light Phone, gemacht für E-Ink-Handys und für alle, die sich einen ruhigen Startbildschirm wünschen. Keine Symbole, keine Farben, kein Hintergrundbild: eine einzige Spalte aus Wörtern.
+
+• Jeder Bildschirm ist weiß auf schwarz oder schwarz auf weiß. Gewechselt wird mit einem Doppeltipp auf eine leere Stelle, über eine Schnelleinstellungskachel oder in den Einstellungen (dort gibt es auch „dem System folgen“).
+• Der Startbildschirm ist eine feste Seite, die nie scrollt. Er trägt eine Spalte von Kacheln: eine App (ihr Name), eine Kategorie (ein Name, der eine Textliste von Apps öffnet) oder ein Widget. Ein kleines Raster aus 3 bis 5 Feldern am unteren Rand hält die unverzichtbaren Apps (Telefon, Nachrichten…) als einfarbige Zeichen bereit. Weitere Startseiten nach Wunsch, erreichbar durch seitliches Wischen.
+• Eingebaute Text-Widgets mit fester Höhe, damit sich auf der Seite nie etwas verschiebt: Uhr, Wetter (MeteoSchweiz oder Open-Meteo, ohne Schlüssel), Kalender (nächster Termin, + zum Hinzufügen), Aufgaben (eine Liste aus Reader's Tasks oder Tasks.org: ☐ zum Abhaken, + zum Hinzufügen), Wort des Tages (Le Littré), Achtsamkeit (Reader's Mindful Tool), Rekorder (Reader's Recorder), Notizen (Reader's Notes), Buch (Reader's Books). Auch jedes übliche App-Widget lässt sich hinzufügen.
+• Zwei Bücher wohnen neben dem Startbildschirm: Wischen nach rechts oder links öffnet einen ganz schlichten Reader (EPUB, MOBI, FB2, reiner Text), der dort weitermacht, wo man aufgehört hat.
+• Nach oben wischen für alle Apps, alphabetisch, mit Suche; nach oben wischen und halten für eine Textliste der zuletzt verwendeten Apps; nach unten wischen für die Benachrichtigungsleiste. Langes Drücken für alles Übrige: hinzufügen, bearbeiten, umbenennen, verschieben, durch Ziehen anordnen, entfernen, App-Info, deinstallieren.
+• Export und Import der gesamten Konfiguration als JSON-Datei.
+
+Der Launcher selbst spricht nie mit einem Server (die Wetterkachel fragt MeteoSchweiz oder Open-Meteo direkt ab, ohne Schlüssel). Kein Konto, kein Tracking. Englisch, Französisch, Deutsch, Spanisch, Portugiesisch, Russisch. Freie Software, MIT-Lizenz; App-Liste und Widget-Anbindung folgen µLauncher (MIT).
+
+Pierre Gallaz · entwickelt mit Claude Code

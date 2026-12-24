@@ -1,0 +1,12 @@
+Um launcher Android em preto e branco, só de texto, no espírito do Light Phone, pensado para celulares e-ink e para quem quer uma tela inicial tranquila. Sem ícones, sem cores, sem papel de parede: uma única coluna de palavras.
+
+• Cada tela é branco sobre preto ou preto sobre branco. Alterna-se com um duplo toque em um espaço vazio, por um bloco das Configurações rápidas ou nas configurações (que oferecem também «seguir o sistema»).
+• A tela inicial é uma página fixa que nunca rola. Tem uma coluna de mosaicos: um aplicativo (seu nome), uma categoria (um nome que abre uma lista de aplicativos em texto) ou um widget. Uma pequena grade de 3 a 5 quadrados embaixo guarda os aplicativos indispensáveis (telefone, mensagens…) como glifos monocromáticos. Mais páginas iniciais, se quiser, deslizando para os lados.
+• Widgets de texto integrados, de altura fixa, para que nada na página mude de lugar: relógio, tempo (MeteoSwiss ou Open-Meteo, sem chave), agenda (próximo evento, + para adicionar), tarefas (uma lista do Reader's Tasks ou do Tasks.org: ☐ para concluir, + para adicionar), palavra do dia (Le Littré), atenção plena (Reader's Mindful Tool), gravador (Reader's Recorder), notas (Reader's Notes), livro (Reader's Books). Também se pode adicionar qualquer widget comum de aplicativo.
+• Dois livros vivem ao lado da tela inicial: deslizar para a direita ou para a esquerda abre um leitor muito simples (EPUB, MOBI, FB2, texto simples) que retoma de onde se parou.
+• Deslizar para cima para todos os aplicativos, por ordem alfabética, com pesquisa; deslizar para cima e manter para uma lista em texto dos aplicativos recentes; deslizar para baixo para o painel de notificações. Toque longo para todo o resto: adicionar, editar, renomear, mover, organizar arrastando, remover, informações do aplicativo, desinstalar.
+• Exportação e importação de toda a configuração em um arquivo JSON.
+
+O launcher nunca fala ele mesmo com um servidor (o mosaico do tempo consulta diretamente a MeteoSwiss ou o Open-Meteo, sem chave). Sem conta, sem rastreamento. Inglês, francês, alemão, espanhol, português, russo. Software livre, licença MIT; a lista de aplicativos e a vinculação dos widgets seguem o µLauncher (MIT).
+
+Pierre Gallaz · desenvolvido com Claude Code

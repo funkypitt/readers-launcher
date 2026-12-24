@@ -1,0 +1,12 @@
+Un launcher de Android en blanco y negro, solo de texto, en el espíritu del Light Phone, pensado para celulares e-ink y para quien quiera una pantalla de inicio tranquila. Sin íconos, sin colores, sin fondo de pantalla: una sola columna de palabras.
+
+• Cada pantalla es blanco sobre negro o negro sobre blanco. Se cambia con un doble toque en un espacio vacío, desde un mosaico de Configuración rápida o en los ajustes (que ofrecen también «seguir el sistema»).
+• La pantalla de inicio es una página fija que nunca se desplaza. Lleva una columna de mosaicos: una aplicación (su nombre), una categoría (un nombre que abre una lista de aplicaciones en texto) o un widget. Una pequeña cuadrícula de 3 a 5 casillas en la parte inferior guarda las aplicaciones imprescindibles (teléfono, mensajes…) como glifos monocromos. Más páginas de inicio si se desea, deslizando hacia los lados.
+• Widgets de texto integrados, de altura fija, para que nada se mueva nunca en la página: reloj, tiempo (MeteoSwiss u Open-Meteo, sin clave), agenda (próximo evento, + para agregar), tareas (una lista de Reader's Tasks o Tasks.org: ☐ para completar, + para agregar), palabra del día (Le Littré), atención (Reader's Mindful Tool), grabadora (Reader's Recorder), notas (Reader's Notes), libro (Reader's Books). También se puede agregar cualquier widget estándar de aplicación.
+• Dos libros viven junto a la pantalla de inicio: deslizar a la derecha o a la izquierda abre un lector muy sencillo (EPUB, MOBI, FB2, texto sin formato) que retoma la lectura donde se dejó.
+• Deslizar hacia arriba para ver todas las aplicaciones, por orden alfabético, con búsqueda; deslizar hacia arriba y mantener para una lista en texto de las aplicaciones recientes; deslizar hacia abajo para el panel de notificaciones. Un toque largo para todo lo demás: agregar, editar, renombrar, mover, ordenar arrastrando, quitar, información de la aplicación, desinstalar.
+• Exportación e importación de toda la configuración en un archivo JSON.
+
+El launcher nunca habla por sí mismo con un servidor (el mosaico del tiempo consulta directamente a MeteoSwiss u Open-Meteo, sin clave). Sin cuenta, sin rastreo. Inglés, francés, alemán, español, portugués, ruso. Software libre, licencia MIT; la lista de aplicaciones y la vinculación de widgets siguen a µLauncher (MIT).
+
+Pierre Gallaz · desarrollado con Claude Code
